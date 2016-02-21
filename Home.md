@@ -7,6 +7,6 @@
   1. [環境設定](https://github.com/owl/owl/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
   1. [Webサーバーの設定(Apache, Nginx)](https://github.com/owl/owl/wiki/Web%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A(Apache,-Nginx))
 1. アップデート
-  1. アップデート
+  1. [アップデート](https://github.com/owl/owl/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)
 1. その他
   1. よくある質問
